@@ -33,8 +33,8 @@ keywords = ["robotics", "gripper", "multi-sensor", "imitation-learning"]
 
 [project.urls]
 Homepage = "https://tomohiromotoda.github.io/nia.propra/"
-Repository = "https://github.cin/TomohiroMOTODA/rmb.propra/"
-Issues = "https://github.cin/TomohiroMOTODA/rmb.propra/issues/"
+Repository = "https://github.com/aistairc/rmb.propra/"
+Issues = "https://github.com/aistairc/rmb.propra/issues/"
 
 
 [project.optional-dependencies]
