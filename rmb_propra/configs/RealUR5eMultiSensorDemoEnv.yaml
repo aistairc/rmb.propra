@@ -1,0 +1,22 @@
+robot_ip: "192.168.11.4"
+camera_ids:
+  front: "145522061194"
+  hand: "153122078546"
+
+finger_sensor_topics:
+  finger_sensor_1: "finger_sensor_1/force_and_distance"
+  # finger_sensor_2: "finger_sensor_2/force_and_distance"
+
+finger_sensor_message_type: "finger_sensor_ros_msgs/msg/ForceAndDistanceData"
+finger_sensor_fields: ["force", "distance"]
+finger_sensor_field_sizes:
+  force: 3
+  distance: 6
+# Updated messages can be enabled without changing code, for example:
+# finger_sensor_fields: ["force", "sound", "tactile", "torque"]
+# finger_sensor_field_sizes: {force: 3, sound: 1, tactile: 3, torque: 3}
+finger_sensor_qos_depth: 10
+finger_sensor_ring_buffer_size: 100 # 計測バッファのサイズ。PCスペックに応じて設定する。
+finger_sensor_save_chunk_size: 100 # 保存するチャンクデータのサイズ
+finger_sensor_timeout_sec: 2.0
+finger_sensor_required: true

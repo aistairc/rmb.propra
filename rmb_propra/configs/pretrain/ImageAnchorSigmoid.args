@@ -1,0 +1,3 @@
+ImageAnchor
+--contrastive_loss_type
+sigmoid_pairwise

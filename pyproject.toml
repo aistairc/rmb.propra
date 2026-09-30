@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rmb-propra"
+version = "1.0.0"
+description = "PROPRA: Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning"
+readme = "README.md"
+requires-python = ">=3.10"
+# RoboManipBaselines (robo_manip_baselines) must be installed separately:
+# https://github.com/isri-aist/RoboManipBaselines
+dependencies = [
+    "torch",
+    "torchvision",
+    "diffusers==0.11.1",
+    "huggingface_hub==0.21.4",
+    "numpy",
+    "opencv-python",
+    "h5py",
+    "matplotlib",
+    "psutil",
+    "pyyaml",
+    "tqdm",
+]
+authors = [
+    { name = "Tomohiro Motoda", email = "tomohiro.motoda@aist.go.jp" },
+]
+maintainers = [
+    { name = "Tomohiro Motoda", email = "tomohiro.motoda@aist.go.jp" },
+]
+keywords = ["robotics", "gripper", "multi-sensor", "imitation-learning"]
+
+[project.urls]
+Homepage = "https://tomohiromotoda.github.io/nia.propra/"
+Repository = "https://github.cin/TomohiroMOTODA/rmb.propra/"
+Issues = "https://github.cin/TomohiroMOTODA/rmb.propra/issues/"
+
+
+[project.optional-dependencies]
+# Language-conditioned training / rollout (--language_conditioned, DiTBlockPolicy)
+language = [
+    "sentence-transformers",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["rmb_propra*"]
+
+[tool.setuptools.package-data]
+rmb_propra = ["configs/*.yaml", "configs/pretrain/*.args"]

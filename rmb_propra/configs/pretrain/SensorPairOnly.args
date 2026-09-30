@@ -1,0 +1,5 @@
+Propra
+--anchor_loss_weight
+0
+--sensor_pair_contrastive_weight
+1.0
