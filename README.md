@@ -22,8 +22,8 @@ This code builds on [RoboManipBaselines](https://github.com/isri-aist/RoboManipB
 ```bash
 # 1. Install RoboManipBaselines (see its README)
 # 2. Install this package
-git clone https://github.com/TomohiroMOTODA/RMB_MultiSensorGripper.git
-cd RMB_MultiSensorGripper
+git clone https://github.com/aistairc/rmb.propra.git
+cd rmb_propra
 pip install -e .
 # Optional: language-conditioned policies (--language_conditioned, DiTBlockPolicy)
 pip install -e ".[language]"
