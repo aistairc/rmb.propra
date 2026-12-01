@@ -1,6 +1,6 @@
 <div>
 
-# Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning
+# PROPRA: Self-Supervised Anchoring of Fingertip Sensing to Proprioception and Proactive Actions for Robot Imitation Learning
 
 [Tomohiro Motoda](https://scholar.google.com/citations?user=5MO4rRUAAAAJ)<sup>1</sup>, Masaki Murooka<sup>2</sup>, Keisuke Shirai<sup>1</sup>, Hanbit Oh<sup>1</sup>, Ryoichi Nakajo<sup>1</sup>, Shotaro Miwa<sup>1</sup>, Hugo Duarte<sup>1</sup>, Roman Mykhailyshyn<sup>1</sup>, and Yukiyasu Domae<sup>1</sup>
 
